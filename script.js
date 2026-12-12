@@ -391,3 +391,352 @@ function uzunlik(str) {
 console.log(uzunlik("apple")); // 5
 console.log(uzunlik("make")); // 4
 console.log(uzunlik("")); // 0
+
+// 41.Funksiya 2ta argument qabul qiladi. Birinchi argument
+// ikkinchi argumentdan katta emas. Agar birinchi argumentni
+// ikkinchisiga bo’linsa, funksiya true qaytaradi aks holda false
+
+function ipr(arg1, arg2) {
+  arg1 >= arg2;
+  if (arg1 % arg2 == 0) {
+    console.log(true);
+  } else {
+    console.log(false);
+  }
+}
+ipr(95, 5);
+
+// 42.Funksiyaga raqam string ko’rinishida berilsa, funksiya ushbu
+// ma’lumotni yana raqam ma’lumot turi ko’rinishida qaytarib
+// bersin
+function number(son) {
+  return Number(son);
+}
+console.log(number("99"));
+
+// 43.To’rtburchakning yuzini hisoblaydigan funksiya yasang.
+// Bunda funksiyaga to’rtburchakning(ya’ni to’g’ri turtburchak)
+// tomonlari beriladi. Funksiya uning yuzini qaytarishi kerak,
+// agar tomonlar xato kiritilgan bo’lsa funksiya -1 qaytarsin.
+function yuz(boy, en) {
+  if (boy <= en) {
+    return -1;
+  }
+  return boy * en;
+}
+console.log(yuz(6, 6));
+
+// 44.Funksiyaga ism va familiya argument qilib berilsa, funksiya
+// “ism, familiya” formatdagi string qaytarsin
+
+function IsmFam(ism, familiya) {
+  return `${familiya} ${ism}`;
+}
+console.log(IsmFam("sardorbek", " ibrohimjonov"));
+
+// 45.Quyidaga namunani kuzatgan holda funksiya yasang
+
+function bug(matn) {
+  if (matn.includes("good")) {
+    console.log(true);
+  } else if (matn.includes("bad")) {
+    console.log(false);
+  }
+}
+bug("it's a good day");
+
+// 46.Shunday funksiya yasangki, ushbu funksiya 2ta argument
+// qabul qiladi. Birinchi argument massive, ikkinchi argument
+// ushbu massivni boshidan boshlab nechta elementni tushurib
+// qoldirish. Tushirib qoldirilgandan so’ng funksiya natijani
+// qaytarsin.
+
+function massive(arr, son) {
+  return arr.slice(son);
+}
+console.log(massive([1, 2, 3], 1));
+console.log(massive([1, 2, 3], 2));
+console.log(massive([1, 2, 3], 5));
+console.log(massive([1, 2, 3], 0));
+
+// 47.Funksiya argument sifatida ovoz berib qo’llab quvvatlashlar
+// soni va ovoz berib qo’llamaganlar sonini qabul qiladi. Funksiya
+// natijani qaytarsin.
+function ovozlar(yes, no) {
+  return yes - no;
+}
+console.log(ovozlar(12, 19));
+
+// 48.Funksiya son qabul qilsa, ushbu sonning negativini qaytarsin
+
+function minus(son) {
+  return son / -1;
+}
+console.log(minus(4));
+
+// 49.Massivni elementlarini o’rnin almashtiradigan funksiya
+// yasang. Reverse metodi siz ham urinib ko’ring.
+function teskari(arr) {
+  return arr.reverse();
+}
+console.log(teskari([1, 2, 3, 4, 5]));
+
+// 50.Kinoteatrga bollar kino ko’rgani kirmoqchi bunda 2ta talab
+// mavjud. Shunda funksiya 2ta argument qabul qiladi. Bolaning
+// yoshini va ota-onasi bilan birgami degan boolean qiymat. Agar
+// bolaning yoshi kamida 15 bo’lsa va ota-onasi bilan birga bo’lsa
+// funksiya true qaytarsin aks holda false.
+function kino(age, OtaOna) {
+  if (age <= 15 && OtaOna === true) {
+    return true;
+  }
+  return false;
+}
+console.log(kino(16));
+
+// 51.Quyidagi namunalarda kamchilik bor funksiya aslida har
+// bir massivning elementiga 1 qo’shishi kerak. Funksiya to’g’ri
+// yasang
+
+function qow(arr) {
+  let count = [];
+  for (let i = 0; i < arr.length; i++) {
+    count.push(arr[i] + 1);
+  }
+  return count;
+}
+console.log(qow([1, 2, 3, 4, 5]));
+
+// 52.Template string yordamida ya’ni backticlar orqali “ ushbu
+// formatdagi stringni hosil qiling
+var ism = "sardorbek";
+var familiya = "ibrohimjonov";
+var natija = ` ${ism} ${familiya}`;
+console.log(natija);
+
+// 53.Quyidagi namunani ternary operator ko’rinishida yozing.
+// Ternary operatorga misol:
+function ternary(son1, son2) {
+  if (son1 === son2) {
+    return "sonlar teng";
+  }
+  return "sonlar teng emas";
+}
+console.log(ternary(2, 2));
+
+// 54.Funksiya string qabul qiladi. Agar ushbu stringning uzunligi.
+// juft bo’lsa funksiya true qaytarsin, aks holda false
+
+function str(matn) {
+  if (matn.lenght % 2 == 0) {
+    return true;
+  }
+  return false;
+}
+console.log(str("salom"));
+
+// 55.Funksiya 2ta argument qabul qiladi. Ikkala argument ham
+// son, funksiya 1-sonni 2-songa darajaga ko’tarilgan qiymatni
+// qaytarsin
+
+function daraja(son1, son2) {
+  return son1 ** son2;
+}
+console.log(daraja(2, 10));
+
+// 56.Funksiya massiv qabul qiladi. Ushbu funksiya massivning
+// so’nggi elementini qaytarib bersin.
+
+function last(arr) {
+  return arr[arr.length - 1];
+}
+console.log(last([1, 2, 3, 4, 5]));
+
+// 57.Kabisa yilini aniqlaydigan funksiya yasang. Agar kiritilgan
+// yil kabisa bo’lsa funksiya true qaytaradi, aks holda false. Kabisa
+// yili 4ga bo’linadigan yil bo’lib, lekin 100ga bo’linsa u holda
+// 400ga ham bo’linganidagina kabisa hisoblanadi
+
+function kabisa(yil) {
+  yil.length = 4;
+  if (yil % 4 == 0) {
+    return "kabisa yili";
+  }
+  return "kabisa yili emas";
+}
+console.log(kabisa(2020));
+
+// 58.Funskiyaga so’z kiritilsa funksiya ushbu so’zni birinchi
+// harfisiz qaytarib bersin
+
+function xarf(matn) {
+  return matn.slice(1);
+}
+console.log(xarf("olma"));
+
+// 59.Boolen qiymatini teskarisini qaytarib beradigan funksiya
+// yasang.
+
+function teskari(qiymat = Boolean) {
+  if ((qiymat = true)) {
+    return false;
+  }
+  return true;
+}
+console.log(teskari(true));
+
+// 60.Funskiya son qabul qiladi, agar son juft bo’lsa funskiya “juft”
+// qaytaradi, agar toq bo’lsa “toq” qaytarsin.
+function juftoq(son) {
+  if (son % 2 == 0) {
+    return "juft";
+  }
+  return "toq";
+}
+console.log(juftoq(15));
+
+// 61.Quyidagi rasmga muvofiq qutilar teriladi. Qutilarning
+// qavatiga qarab ularning soni oshib boradi
+function quti(qavat) {
+  return qavat * qavat;
+}
+console.log(quti(4));
+
+// 62.Funskiya massiv qabul qiladi, ushbu massivni ichida yoki
+// stringlar yoki numberlar joyshlashgan bo’ladi. funksiya massiv
+// elementlarini bitta string qilib qaytarsin.
+
+function strnum(arr) {
+  let bow = "";
+  for (let i = 0; i < arr.length; i++) {
+    bow += arr[i];
+  }
+  return bow;
+}
+console.log(strnum(["salom", 123, "hello"]));
+
+// 63.Funksia 2ta sonlardan iborat massiv qabul qilsa, ularni
+// birlashtirib bitta massiv ko’rinishida qaytarib bersin
+function masqow(arr) {
+  let qowvor = [];
+  for (let i = 0; i < arr.length; i++) {
+    qowvor.push(...arr[i]);
+  }
+  return qowvor;
+}
+console.log(
+  masqow([
+    [1, 2, 3],
+    [1, 2, 3],
+  ]),
+);
+
+// 64.Funskiya 2ta argument qabul qiladi. 1-argument massiv,
+// 2-argument ushbu massivning biron elementi. Funksiya ushbu
+// elementning massiv ichida nechinchi indexda turishini qaytarib
+// bersin
+
+function sanoq(arr, str) {
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === str) {
+      return i;
+    }
+  }
+}
+console.log(sanoq(["hi", "edabit", "fgh", "abc"], "fgh"));
+
+// 65.Funksiya massive bilan index qabul qilsa, ushbu indexdagi
+// massiv elementini qaytarsin.
+// !!! Indexni eng kichik qiymatga qarab yaxlitlang.
+function inmas(arr, index) {
+  index = Math.floor(index);
+  return arr[index];
+}
+console.log(inmas([1, 2, 3, 4, 5, 6], 10 / 2));
+
+// 66.Quyidagi namunani kuzatgan holda funksiya yasang
+
+function qow(arr) {
+  let count = 0;
+  for (let i = 0; i < arr.length; i++) {
+    count += arr[i];
+  }
+  return count;
+}
+console.log(qow([1, 2, 3, 4, 5]));
+
+// 67.Funksiyaga son so’z ko’rinishida kiritilsa, raqam ko’rinishida
+// qaytarilsin
+// “bir” -> 1
+
+function sozson(matn) {
+  switch (matn) {
+    case "nol":
+      return 0;
+      break;
+    case "bir":
+      return 1;
+      break;
+    case "ikki":
+      return 2;
+      break;
+    case "uch":
+      return 3;
+      break;
+    case "tort":
+      return 4;
+      break;
+    case "besh":
+      return 5;
+      break;
+    case "olti":
+      return 6;
+      break;
+    case "yetti":
+      return 7;
+      break;
+    case "sakkiz":
+      return 8;
+      break;
+    case "toqqiz":
+      return 9;
+      break;
+    default:
+      break;
+  }
+}
+console.log(sozson("bir"));
+
+// 68.Funskiyaga sonlar massivi beriladi, va 2-argument sifatida
+// bitta son beriladi agar ushbu son massivni ichida bo’lsa funksiya
+// true qaytarsin, aks holda false
+
+function tp(arr, str) {
+  for (let i = 0; i < arr.length; i++) {
+    if ((arr[i] = str)) {
+      return true;
+    }
+  }
+}
+console.log(tp([1, 2, 3, 4, 5], 3));
+
+// 69.Funskiya sonlar va stringlar massivi berilsa, massivning
+// ichidagi sonlarni stringga o’girib, ushbu massivni funksiya yana
+// qaytarib bersin
+function qaytar(arr) {
+  let bow = [];
+  for (let i = 0; i < arr.length; i++) {
+    bow.push(arr[i].toString());
+  }
+  return bow;
+}
+console.log(qaytar([1, 2, "a", "b"]));
+
+// 70.Kubik rubik yasash uchun kubikchalar kerak bo’ladi.
+// Funksiya kubik rubikni necha qatorligiga qarab turib,
+// kubikchalar sonini qaytasin.
+
+function kubik(n) {
+  return n * n * 6;
+}
+console.log(kubik(3));
