@@ -740,3 +740,360 @@ function kubik(n) {
   return n * n * 6;
 }
 console.log(kubik(3));
+
+// 71.Oddiy avtomobil 4ta yo’lovchi va 1ta havdovchini o’z ichiga
+// olishi mumkin. Bundan kelib chiqib safarga chiqish uchun
+// odamlar soni aniq bo’lsa funksiya kamida nechta avtomobil
+// kerakligini qaytarsi
+function avto(num) {
+  let yolovchi = 4;
+  if (avto == yolovchi) {
+  }
+  return num / yolovchi;
+}
+console.log(avto(40));
+
+// 72.Funksiya tekshirisin, agar unga berilgan stringda bo’sh joy
+// mavjud bo’lsa true qaytarsin, aks holda false
+function tf(bulin) {
+  if (bulin.includes(" ")) {
+    return true;
+  } else {
+    return false;
+  }
+}
+console.log(tf("Hello World"));
+
+// 73.Funksiya biron qutining olchamlari ma’lumotlarini object
+// sifatida qabul qiladi. funksiya ushbu qutining hajmini qaytarib
+// bersin. Hajm = Balandlik * Eni * Uzunlik
+function hajm(quti) {
+  return quti.width * quti.length * quti.height;
+}
+
+console.log(hajm({ width: 2, length: 5, height: 1 }));
+
+// 74.Funksiya son1, son2 va massiv qabul qiladi. Funksiya ushbu
+// massivni ichidan son1dan katta va son2dan kichik sonlarni
+// ajratib olib yangi massiv qaytarsin. Bunda son1 doim son2dan
+// kichik.
+function compare(son1, son2, arr) {
+  let yangi = [];
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > son1 && arr[i] < son2) {
+      yangi.push(arr[i]);
+    }
+  }
+  return yangi;
+}
+console.log(compare(3, 8, [1, 5, 95, 0, 4, 7]));
+
+// 75.Funksiya massiv qabul qiladi. Ushbu funksiya unga berilgan
+// massiv elementlariga mos o’rinda joylashgan elementlarning
+// turini saqlagan massiv qaytarsin.
+
+function turlar(arr) {
+  let yangi = [];
+  for (let i = 0; i < arr.length; i++) {
+    yangi.push(typeof arr[i]);
+  }
+  return yangi;
+}
+console.log(turlar([1, 2, "null", []]));
+
+// 76.Funskiya string va number qabul qiladi. Funksiya ushbu
+// stringni berilgan son miqdoricha qayta-qayta yozib natijani
+// string ko’rinishida qaytarsin.
+function kopaytirish(str, miqdor) {
+  if (typeof str === "string" && typeof miqdor === "number") {
+    return str.repeat(miqdor);
+  } else {
+    return "ikkalasi ham raqam";
+  }
+}
+console.log(kopaytirish("Matt", 3));
+
+// 77.Funksiyaga so’z kiritilsa, agar ushbu so’z ko’plikda bo’lsa
+// funksiya true qaytarsin, aks holda false.
+
+function koplik(str) {
+  if (str.includes("lar")) {
+    return true;
+  } else {
+    return false;
+  }
+}
+console.log(koplik("senlar"));
+
+// 78.Funksiya string qabul qiladi. Ushbu funksiya ushbu stringni
+// bosh va oxirgi harflarini birlashtirgan stringni qaytarsin.
+function nen(str) {
+  let yangi = "";
+  let everything = str.charAt(0);
+  let something = str.charAt(str.length - 1);
+  yangi += something + everything;
+  return yangi;
+}
+console.log(nen("salom"));
+
+// 79.Jon so’zni qiynalib talaffuz qiladi. Masalan quyosh so’zini
+// qu… qu… quyosh deb, daraxt so’zini da… da… daraxt deb, ya’ni
+// boshida 2 marta so’zini 2ta harfini aytadi keyin hammasini.
+// Agar funksiya string kiritilsa xuddi shunday formatda string
+// qaytarsin.
+function ikki(str) {
+  let yangi = "";
+  let something = str.slice(0, 2);
+  let qaytar = something.repeat(2);
+  yangi += qaytar + str;
+  return yangi;
+}
+console.log(ikki("outstanding"));
+
+// 80.Quyidaga namunani kuzatgan holda funksiya yasang
+function ahvol(kayfiyat) {
+  let result = "Today, I am feeling ";
+  if (kayfiyat === "") {
+    return "Today, I am feeling natural";
+  } else {
+    return (result += kayfiyat);
+  }
+}
+console.log(ahvol(""));
+
+// 81.Funksiyaga so’z berilsa, ushbu funksiya ushbu so’zda nechta
+// bo’g’in borligini aytsin
+function soz(bogin) {
+  let harflar = "AEIOUaeiou";
+  let count = 0;
+  for (let i = 0; i < bogin.length; i++) {
+    if (harflar.includes(bogin[i])) {
+      count++;
+    }
+  }
+  return count;
+}
+console.log(soz("salom"));
+
+// 83.Funksiyaga 2ta so’z beriladi, anashu 2ta so’z bir-biriga teng
+// bo’lsa true qaytsin, aks holda false. Bunda ikkala so’zining katta
+// yoki kichik harflarda yozilgani ahamiyatsiz deb oling.
+function tekshir(str1, str2) {
+  return str1.toLowerCase() === str2.toLowerCase();
+}
+console.log(tekshir("sAlOm", "salom"));
+
+// 84.Funksiyaga so’z berilsa, funksiya ushbu so’zining nechta
+// belgidan iborat ekanligini qaytarsin. Bunda string.length
+// propertisizdan foydalanish mumkin emas !!!
+
+function sozsoni(soz) {
+  let count = 0;
+  for (let i = 0; i < soz.length; i++) {
+    count++;
+  }
+  return count;
+}
+console.log(sozsoni("salom"));
+
+// 85. Karona virusdan tuzalganlar soni, yangi kasallanganlar
+// soni va hozirda kasallar soni natijalari qo’limizda mavjud.
+// Tuzalganlar soni va yangi kasallar soni har kuni bir xil natija.
+// Funksiya necha kundan keyin barcha tuzalishini qaytarsin.
+function kun(tuzalgan, yangi, kasallar) {
+  let count = 0;
+
+  while (kasallar > 0) {
+    kasallar -= tuzalgan - yangi;
+    count++;
+  }
+
+  return count;
+}
+
+console.log(kun(4000, 2000, 77000)); // 39
+
+// 86.Quyidagi namunani kuzatgan holda funkisya yasang.
+function ola(arr) {
+  let count = [];
+  for (let i = 0; i < arr.length; i++) {
+    count.push(arr[i] * 2);
+  }
+  return count;
+}
+console.log(ola([2, 5, 3]));
+
+// 87.Funksiya so’zlar massivini qabul qiladi. Funksiya ana shu
+// so’zlarning uzunligidan iborat bo’lgan yangi massiv qaytarsin
+function nam(arr) {
+  let count = [];
+  for (let i = 0; i < arr.length; i++) {
+    count.push(arr[i].length);
+  }
+  return count;
+}
+console.log(nam(["salom", "tikaman"]));
+
+// 88.Taksi kilometriga 1000 so’mdan haq oladi. Lekin birinchi
+// kilometri 4000 so’m. Agar funksiya taksiga to’langan yakuniy
+// summani qabul qilsa. Funksiya taksining necha kilometr yurganini qaytarsin
+function taksi(summa) {
+  let km = 1;
+  summa -= 4000;
+
+  for (let i = 0; i < summa; i += 1000) {
+    km++;
+  }
+
+  return km;
+}
+
+console.log(taksi(7000)); // 4
+
+// 89.Funksiya matn qabul qilsa, ushbu funksiya ushbu matnda “d”
+// harfi nechi marta ishtirok etganligini qaytarsin. “d” harfining
+// katta kichikligini ahamiyati yo’q.
+function qaytar(str) {
+  let harf = "Dd";
+  let count = 0;
+  for (let i = 0; i < str.length; i++) {
+    if (harf.includes(str[i])) {
+      count++;
+    }
+  }
+  return count;
+}
+console.log(qaytar("damaD"));
+
+// 90.Funksiya string qabul qiladi. Va har belgini orasiga bo’sh joy
+// qo’yib qaytarsin.
+function bow(space) {
+  let joy = "";
+  for (let i = 0; i < space.length; i++) {
+    joy += space[i] + " ";
+  }
+  return joy;
+}
+
+//   91.Funksiya 2ta son argument qabul qiladi. Funksiya shunday
+// qiymat qaytarsinki, ushbu qiymat ana shu ikkala sondan katta
+// va 2-chi songa bo’linsin"));
+function arg(son1, son2) {
+  for (let i = son1 + 1; i < 100000; i++) {
+    if (i > son1 && i % son2 == 0) {
+      return i;
+    }
+  }
+}
+console.log(arg(5, 3)); // 6
+console.log(arg(10, 4)); // 12
+
+// 92.Agar men cafedan 3ta kofe olsam yana 1ta tekinga qo’shib
+// berishadi. Funksiya nechta kofe olsam meni qo’limda jami
+// nechta kofe bo’lishini qaytarsin.
+function kofe(prize) {
+  let bepul = Math.floor(prize / 3);
+  return prize + bepul;
+}
+console.log(kofe(4));
+
+// 93.Funksiyaga string va son berilsa, ushbu stringning oxirigi
+// belgisini funksiya son marta takrorlab qaytarib bersin
+function takrorla(str, num) {
+  let count = str;
+  for (let i = 0; i < num; i++) {
+    count += str.charAt(str.length - 1);
+  }
+  return count;
+}
+console.log(takrorla("salom", 3));
+// 94.Funksiyaga sonlar massivi berilsa, Ana shu massivdagi 5dan
+// katta bo’lgan elementlarni yig’indiisini qaytarsin.
+function besh(arr) {
+  let count = 0;
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > 5) {
+      count += arr[i];
+    }
+  }
+  return count;
+}
+console.log(besh([1, 5, 20, 30, 4, 9, 18]));
+
+// 95.Funksiyaga massiv berilsa, ushbu funksiya massiv elementlarini barchasini yigindisini qaytarsin
+function qow(arr) {
+  let count = 0;
+  for (let i = 0; i < arr.length; i++) {
+    count += arr[i];
+  }
+  return count;
+}
+console.log(qow([-2, 84, 23]));
+
+// 96.Funksiyaga faylning manzili kiritiladi. Funksiya ushbu
+// ma’lumotdan faylining nomi ajratib bersin.
+function faylNomi(manzil) {
+  let index = manzil.lastIndexOf("/");
+  return manzil.slice(index + 1);
+}
+
+console.log(faylNomi("C:/Users/Sardor/Desktop/photo.png"));
+
+// 97.Doston uyidan masofalar bosib o’tadi. Uyidan yo oldinga
+// yoki orqaga. Bosib o’tilgan masoflar massivi funksiya berilsa,
+// funksiya Doston uyiga qaytishi uchun qancha masofa bosib
+// o’tishini aytsin
+function Doston(arr) {
+  let count = 0;
+  for (let i = 0; i < arr.length; i++) {
+    count += arr[i];
+  }
+  return Math.abs(count);
+}
+console.log(Doston([-6, -6]));
+
+// 98.Funksiya uchburchakning tomonlari argument qilib beriladi.
+// Agar ushbu berilgan tomonlardan uchburchak yasab bo’lsa
+// unda funksiya true qaytarsin, aks holda false. Uchburchakning
+// qoida, istalgan 2ta tomonining yig’igindisi uchunchi tomondan
+// katta bo’lsagina uchburchak hosil bo’ladi.
+function triangle(son1, son2, son3) {
+  if (son1 + son2 > son3 && son1 + son3 > son2 && son3 + son2 > son1) {
+    return true;
+  } else {
+    return false;
+  }
+}
+console.log(triangle(6, 6, 5));
+
+// 99.Funksiya 2 son oralig’gini qabul qilsa, ushbu 2ta son
+// orasidagi sonlardan tuzilgan massivni ushbu funksiya
+// qaytarsin.
+function interval(son1, son2) {
+  count = [];
+  for (let i = son1 + 1; i < son2; i++) {
+    count.push(i);
+  }
+  return count;
+}
+console.log(interval(10, 15));
+
+// 100.Quyidagi namunani kuzatgan holda funksiya yasang
+function namuna(str) {
+  let arr = str.split("*");
+
+  let teg = arr[0];
+  let son = Number(arr[1]);
+
+  let count = "";
+
+  for (let i = 0; i < son; i++) {
+    count += `<${teg}></${teg}>`;
+  }
+
+  return count;
+}
+
+console.log(namuna("div*2"));
+console.log(namuna("p*1"));
+console.log(namuna("li*3"));
